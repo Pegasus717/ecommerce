@@ -5,18 +5,93 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
+        *{
+            /* margin:0; */
+            /* padding:0; */
+            box-sizing:border-box;
+        }
         body{
             font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            
+            
         }
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-content: baseline;
+            align-items: center;
+            position: sticky;
+            top:5px;
+            border:1px solid rgb(176, 167, 167);
+            border-radius: 20px;
+
+        }
+        nav>div>h1{
+            margin-right:20vh;
+            padding-top:0;
+            margin-left:10vh;
+            transition:all 0.3s ease-in-out;
+        }
+        nav>.nav1{
+            width:30vw;
+            display:flex;
+            justify-content: space-between;
+            margin-right:30px;
+            font-weight:bold;
+        }
+        nav>div>h1:hover{
+            scale:1.2;
+            text-shadow:0px 0px 20px blue;
+            cursor:pointer;
+        }
+        nav p{
+            transition: all 0.3s ease-in-out;
+            font-size: 20px;
+        }
+        nav p:hover{
+            scale:1.2;
+            text-decoration: underline ;
+            text-decoration-color: blue;
+            cursor: pointer;
+            text-shadow: 0px 0px 20px blue;
+        }
+.wrapper {
+    height: 80vh;
+    border-radius: 10px;
+    margin: 2px;
+    background: radial-gradient(circle at center, rgba(0,0,255,0.9) 0%, rgba(0,0,0,0.8) 60%, rgba(0,0,0,1) 100%);
+    color:aliceblue;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    gap:20px;
+}
+button{
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(223, 167, 69);
+    padding:5px;
+
+}
+
+
     </style>
 </head>
 <body>
      <nav>
-        <h1>TechShop</h1>
+        <div> <h1>TechShop</h1></div>
+        <div class="nav1">
         <p>Home</p>
         <p>Products</p>
         <p>Cart</p>
         <p>Contact</p>
+        </div>
      </nav>
+     <div class="wrapper">
+       <h1 class="h" style="font-size:60px;">Welcome to TechShop</h1>
+       <p style='font-size:20px'>Discover the latest in technology and electronics</p>
+       <button>Shop Now</button>
+     </div>
 </body>
 </html>
